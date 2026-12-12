@@ -4,24 +4,6 @@
 
 Instead of embedding the user's raw question, this project first asks an LLM to write a *hypothetical* answer, then embeds that answer to search the vector store. The result is often better retrieval for short, vague, or under-specified queries.
 
----
-
-## Table of Contents
-
-- [How HyDE Works](#how-hyde-works)
-- [Features](#features)
-- [Architecture](#architecture)
-- [Getting Started](#getting-started)
-- [Usage](#usage)
-- [Configuration](#configuration)
-- [Project Structure](#project-structure)
-- [Evaluation](#evaluation)
-- [Roadmap](#roadmap)
-- [References](#references)
-- [Contributing](#contributing)
-- [License](#license)
-
----
 
 ## How HyDE Works
 
